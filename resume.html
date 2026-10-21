@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagaraju - Resume</title>
+    <style>
+        :root {
+            --primary: #8b5cf6;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-main);
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg);
+            padding: 3.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+        }
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .contact-info a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        section {
+            margin-bottom: 2.5rem;
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .item {
+            margin-bottom: 1.5rem;
+        }
+        .item:last-child {
+            margin-bottom: 0;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.3rem;
+        }
+        .item-title {
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: #111827;
+        }
+        .item-subtitle {
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .item-date {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        p {
+            margin: 0 0 0.5rem 0;
+            color: var(--text-muted);
+            text-align: justify;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+        }
+        .skill-category {
+            font-weight: 600;
+            color: #111827;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+        .skill-list {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        
+        .print-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            width: fit-content;
+            margin: 0 auto 2rem auto;
+            padding: 0.8rem 1.8rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(139, 92, 246, 0.4);
+            transition: all 0.3s ease;
+        }
+        .print-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.6);
+            background: #7c3aed;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+                border-radius: 0;
+            }
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <button class="print-btn" onclick="window.print()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+            <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+        </svg>
+        Download PDF
+    </button>
+
+    <div class="resume-container">
+        <header>
+            <h1>Nagaraju</h1>
+            <p style="margin-top: 0.5rem; font-size: 1.2rem; color: var(--text-muted); margin-bottom: 0;">B.Tech CSE Student & Aspiring Software Developer</p>
+            <div class="contact-info">
+                <span>📍 Hyderabad, India</span>
+                <span>📧 <a href="mailto:katnamnagaraju28@gmail.com">katnamnagaraju28@gmail.com</a></span>
+                <span>📱 +91 6304863556</span>
+                <span>🔗 <a href="https://www.linkedin.com/in/katnam-nagaraju-17487a438/" target="_blank">LinkedIn</a></span>
+                <span>🐙 <a href="https://github.com/katnamnagaraju" target="_blank">GitHub</a></span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Summary</h2>
+            <p>I’m a B.Tech Computer Science and Engineering student passionate about programming, technology, and software development. I enjoy learning new technologies, building practical projects, and improving my problem-solving skills. I’m currently exploring areas like Java, Python, web development, and AI, with the goal of becoming a skilled software developer.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Sri indu institute of engineering and technology</span>
+                    <span class="item-date">2024 - 2028</span>
+                </div>
+                <div class="item-subtitle">B.Tech in Computer Science and Engineering</div>
+                <p>Focus on software engineering, data structures, algorithms, and web development. Achieved an aggregate of 7.5 CGPA.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Personal ExpenseTracker</span>
+                </div>
+                <div class="item-subtitle">JavaScript, HTML, CSS</div>
+                <p>A simple web-based application designed to help users record, organize, and monitor their daily expenses. I built features to add and categorize expenses, track spending, and view the total amount spent, making it easier to manage personal finances and understand spending habits.</p>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Simple calculator</span>
+                </div>
+                <div class="item-subtitle">JavaScript, HTML, CSS</div>
+                <p>Simple Calculator is a basic calculator application designed to perform common mathematical operations such as addition, subtraction, multiplication, and division. The project provides a simple and user-friendly interface where users can enter numbers and select an operation to quickly get the result.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div>
+                    <span class="skill-category">Languages:</span>
+                    <span class="skill-list">HTML5, Node.js, Python, Java, C Language</span>
+                </div>
+                <div>
+                    <span class="skill-category">Frameworks & Libraries:</span>
+                    <span class="skill-list">Tailwind CSS, React, Vue.js, Node.js</span>
+                </div>
+                <div>
+                    <span class="skill-category">Design Tools:</span>
+                    <span class="skill-list">Figma, Adobe XD, Sketch</span>
+                </div>
+                <div>
+                    <span class="skill-category">Other Skills:</span>
+                    <span class="skill-list">Responsive Design, Git/GitHub, Performance Optimization</span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
